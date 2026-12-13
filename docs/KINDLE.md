@@ -1,57 +1,57 @@
-# Panduan Kindle
+# Kindle guide
 
-Kindle tidak bisa membuka file EPUB yang disalin lewat kabel USB. EPUB harus dikirim lewat layanan **Send to Kindle**. Amazon akan mengubahnya ke format Kindle secara otomatis, lalu buku muncul di Library.
+Kindle cannot open an EPUB copied over a USB cable. The EPUB has to be sent through **Send to Kindle**. Amazon converts it to Kindle format automatically and the book appears in your Library.
 
-Tidak perlu memasang font. Kindle sudah punya font Arab sendiri.
+You do not need to install a font. Kindle has its own Arabic font.
 
-## Cara 1: lewat browser (paling mudah)
+## Method 1: in the browser (easiest)
 
-1. Buka [amazon.com/sendtokindle](https://www.amazon.com/sendtokindle) dan login dengan akun Amazon yang dipakai di Kindle.
-2. Tarik file `Al-Quran-Arab-Latin.epub` ke kotak upload, atau klik untuk memilih file.
-3. Pilih Kindle tujuan, lalu kirim.
-4. Di Kindle, pastikan WiFi menyala lalu lakukan **Sync**. Buku muncul di Library.
+1. Open [amazon.com/sendtokindle](https://www.amazon.com/sendtokindle) and sign in with the Amazon account used on your Kindle.
+2. Drag `Al-Quran-Arab-Latin.epub` onto the upload box, or click to choose the file.
+3. Choose your Kindle and send.
+4. On the Kindle, make sure WiFi is on, then **Sync**. The book appears in your Library.
 
-Batas ukuran file di cara ini 200 MB. Buku ini hanya sekitar 0,8 MB.
+The file size limit for this method is 200 MB. This book is only about 0.8 MB.
 
-## Cara 2: lewat email
+## Method 2: by email
 
-Sekali saja di awal:
+One-time setup:
 
-1. Buka **Manage Your Content and Devices** di Amazon, lalu **Preferences > Personal Document Settings**.
-2. Catat alamat **Send to Kindle Email** milik Kindle-mu (berakhiran `@kindle.com`).
-3. Di bagian **Approved Personal Document E-mail List**, tambahkan alamat email yang akan kamu pakai untuk mengirim.
+1. On Amazon, open **Manage Your Content and Devices**, then **Preferences > Personal Document Settings**.
+2. Note your Kindle's **Send to Kindle Email** address (it ends in `@kindle.com`).
+3. Under **Approved Personal Document E-mail List**, add the email address you will send from.
 
-Setiap kali mengirim:
+Each time you send:
 
-1. Buat email baru dari alamat yang sudah disetujui.
-2. Lampirkan `Al-Quran-Arab-Latin.epub`. Subjek dan isi email boleh kosong.
-3. Kirim ke alamat `@kindle.com` tadi.
-4. Kalau Amazon mengirim email verifikasi, klik tombol verifikasinya.
+1. Write a new email from an approved address.
+2. Attach `Al-Quran-Arab-Latin.epub`. The subject and body can be empty.
+3. Send it to the `@kindle.com` address.
+4. If Amazon sends a verification email, click the verification button.
 
-Batas total lampiran per email 50 MB.
+The total attachment limit per email is 50 MB.
 
-## Cara 3: lewat aplikasi Kindle di HP
+## Method 3: with the Kindle app on your phone
 
-1. Download file EPUB ke HP.
-2. Buka file itu, pilih **Bagikan / Share**, lalu pilih aplikasi **Kindle**.
-3. Buku dikirim ke Library akunmu dan muncul di Kindle setelah Sync.
+1. Download the EPUB to your phone.
+2. Open the file, choose **Share**, then pick the **Kindle** app.
+3. The book is sent to your account's Library and appears on the Kindle after a Sync.
 
-## Cara 4: kabel USB dengan Calibre (opsional)
+## Method 4: USB cable with Calibre (optional)
 
-Pakai cara ini hanya kalau tidak bisa memakai Send to Kindle.
+Use this only if you cannot use Send to Kindle.
 
-1. Install [Calibre](https://calibre-ebook.com) di komputer.
-2. Tambahkan EPUB ke Calibre, lalu **Convert books** ke format **AZW3**.
-3. Colokkan Kindle, salin file `.azw3` ke folder `documents` di Kindle.
+1. Install [Calibre](https://calibre-ebook.com) on your computer.
+2. Add the EPUB to Calibre, then use **Convert books** to make an **AZW3** file.
+3. Connect the Kindle and copy the `.azw3` file into its `documents` folder.
 
-Hasil konversi Calibre untuk teks Arab bisa berbeda dari hasil Send to Kindle. Kalau tampilannya aneh, kembali ke Cara 1.
+Calibre can render the Arabic text differently from Send to Kindle. If it looks wrong, go back to Method 1.
 
-## Masalah umum
+## Troubleshooting
 
-| Gejala | Penyebab | Solusi |
+| Symptom | Cause | Fix |
 |---|---|---|
-| Email ditolak (kode E008) | Alamat pengirim belum disetujui | Tambahkan ke Approved Personal Document E-mail List, lalu kirim ulang |
-| Buku tidak muncul di Kindle | Belum sinkron | Nyalakan WiFi, lalu Sync. Cek juga bagian Docs di Library |
-| Teks Arab terlihat aneh | Hasil konversi atau font | Coba ganti font di menu **Aa**. Laporkan dengan foto lewat Issues |
+| Email rejected (code E008) | Sender address is not approved | Add it to the Approved Personal Document E-mail List and send again |
+| Book does not appear on the Kindle | Not synced yet | Turn on WiFi, then Sync. Also check the Docs section of your Library |
+| Arabic text looks odd | Conversion result or font | Try another font in the **Aa** menu. Report it with a photo in Issues |
 
-Catatan: buku ini belum diuji langsung di Kindle. Tampilan harakat bergantung pada hasil konversi Amazon.
+Note: this book has not been tested on a Kindle yet. How the vowel marks look depends on Amazon's conversion.

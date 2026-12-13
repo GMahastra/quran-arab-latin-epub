@@ -1,63 +1,63 @@
-# Panduan Xteink X3/X4 (CrossPoint)
+# Xteink X3/X4 (CrossPoint) guide
 
-Ringkasnya ada tiga langkah: pastikan firmware CrossPoint minimal 1.5.0, pasang font **NotoQuran**, lalu upload bukunya.
+In short: make sure you have CrossPoint 1.5.0 or newer, install the **NotoQuran** font, then upload the book.
 
-Font perlu dipasang karena font baca bawaan CrossPoint tidak punya huruf Arab. Tanpa font itu, teks Arab tampil sebagai kotak berisi tanda tanya.
+The font is required because CrossPoint's built-in reading fonts have no Arabic letters. Without it, Arabic text shows up as boxes with question marks.
 
-## 1. Cek versi firmware
+## 1. Check your firmware version
 
-Butuh **CrossPoint 1.5.0 atau lebih baru**. Versi ini yang menambahkan penyambungan huruf Arab dan arah tulisan kanan ke kiri.
+You need **CrossPoint 1.5.0 or newer**. This version added Arabic letter shaping and right-to-left text.
 
-Kalau versimu lebih lama, update lewat fitur update di perangkat (WiFi) atau lewat web flasher di [crosspointreader.com](https://crosspointreader.com).
+If yours is older, update from the device (over WiFi) or with the web flasher at [crosspointreader.com](https://crosspointreader.com).
 
-## 2. Pasang font NotoQuran
+## 2. Install the NotoQuran font
 
-NotoQuran adalah gabungan dua font gratis dalam satu keluarga font:
+NotoQuran combines two free fonts into one font family:
 
-- **Noto Sans** untuk semua teks Latin (judul, transliterasi, nomor ayat).
-- **Noto Naskh Arabic** sebagai cadangan, hanya untuk huruf Arab, harakat, dan tanda waqaf.
+- **Noto Sans** for all Latin text (headings, transliteration, verse numbers).
+- **Noto Naskh Arabic** as the fallback, only for Arabic letters, vowel marks and pause marks.
 
-Keduanya perlu digabung karena CrossPoint memakai satu keluarga font untuk seluruh buku.
+They have to be combined because CrossPoint uses a single font family for the whole book.
 
-### Cara A: download file jadi (paling mudah)
+### Option A: download the ready-made files (easiest)
 
-Download `NotoQuran-cpfont.zip` dari halaman **Releases** repositori ini, lalu ekstrak. Isinya folder `NotoQuran` dengan 4 file `.cpfont`. File yang sama juga ada di folder [`dist/fonts/NotoQuran/`](../dist/fonts/NotoQuran). Lanjut ke bagian **Memasang file .cpfont** di bawah.
+Download `NotoQuran-cpfont.zip` from this repository's **Releases** page and extract it. It contains a `NotoQuran` folder with 4 `.cpfont` files. The same files are also in [`dist/fonts/NotoQuran/`](../dist/fonts/NotoQuran). Continue with **Installing the .cpfont files** below.
 
-### Cara B: buat sendiri di Font Builder (tanpa install apa pun)
+### Option B: build them in Font Builder (nothing to install)
 
-1. Buka [crosspointreader.com/fonts](https://crosspointreader.com/fonts).
-2. **Font Family Name:** isi `NotoQuran`.
-3. **Font utama:** upload 4 file dari folder [`fonts/`](../fonts) di repositori ini:
+1. Open [crosspointreader.com/fonts](https://crosspointreader.com/fonts).
+2. **Font Family Name:** enter `NotoQuran`.
+3. **Main font:** upload these 4 files from the [`fonts/`](../fonts) folder of this repository:
    `NotoSans-Regular.ttf`, `NotoSans-Bold.ttf`, `NotoSans-Italic.ttf`, `NotoSans-BoldItalic.ttf`.
 4. **Fallback Font Families:** upload `NotoNaskhArabic-Regular.ttf`.
-5. Centang preset **Default** dan **Arabic**.
-6. Ukuran font biarkan bawaan (4 ukuran: kecil, sedang, besar, sangat besar).
-7. Klik **Build .cpfont files**, lalu download hasilnya (zip).
+5. Tick the **Default** and **Arabic** presets.
+6. Keep the default font sizes (4 sizes: small, medium, large, extra large).
+7. Click **Build .cpfont files**, then download the result (zip).
 
-### Cara C: pakai script
+### Option C: use the script
 
-Di komputer dengan Python 3:
+On a computer with Python 3:
 
 ```bash
 scripts/build_fonts.sh
 ```
 
-Script ini mengunduh konverter font resmi CrossPoint dan menghasilkan folder `dist/fonts/NotoQuran/`.
+The script downloads CrossPoint's official font converter and writes the fonts to `dist/fonts/NotoQuran/`.
 
-### Memasang file .cpfont
+### Installing the .cpfont files
 
-Pilih salah satu:
+Pick one method.
 
-**Lewat WiFi (tanpa melepas kartu SD)**
+**Over WiFi (no need to remove the SD card)**
 
-1. Nyalakan WiFi di Xteink.
-2. Di HP atau laptop yang terhubung ke jaringan yang sama, buka alamat yang tampil di layar WiFi Xteink.
-3. Buka tab **Fonts**, lalu upload keempat file `.cpfont`.
+1. Turn on WiFi on the Xteink.
+2. On a phone or laptop on the same network, open the address shown on the Xteink's WiFi screen.
+3. Open the **Fonts** tab and upload all four `.cpfont` files.
 
-**Lewat kartu SD**
+**With the SD card**
 
-1. Matikan Xteink, lepas kartu SD, colokkan ke komputer.
-2. Salin folder `NotoQuran` ke folder `/.fonts/` di kartu SD (buat foldernya kalau belum ada). Hasilnya seperti ini:
+1. Turn off the Xteink, remove the SD card and plug it into your computer.
+2. Copy the `NotoQuran` folder into `/.fonts/` on the SD card (create that folder if it does not exist). You should end up with:
 
    ```
    /.fonts/NotoQuran/NotoQuran_12.cpfont
@@ -66,28 +66,28 @@ Pilih salah satu:
    /.fonts/NotoQuran/NotoQuran_18.cpfont
    ```
 
-   Nama folder harus sama dengan nama font (`NotoQuran`). Folder `/fonts/` (tanpa titik) juga bisa dipakai.
-3. Pasang kembali kartu SD, lalu nyalakan Xteink.
+   The folder name must match the font name (`NotoQuran`). A `/fonts/` folder (without the dot) also works.
+3. Put the SD card back and turn on the Xteink.
 
-## 3. Upload buku
+## 3. Upload the book
 
-Pilih salah satu:
+Pick one method.
 
-- **Lewat WiFi:** buka alamat yang tampil di layar WiFi Xteink seperti langkah font, lalu upload `Al-Quran-Arab-Latin.epub` di halaman file.
-- **Lewat kartu SD:** salin `Al-Quran-Arab-Latin.epub` ke kartu SD (boleh di folder mana saja, misalnya `/Books/`).
+- **Over WiFi:** open the address shown on the Xteink's WiFi screen, as for the fonts, and upload `Al-Quran-Arab-Latin.epub` on the files page.
+- **With the SD card:** copy `Al-Quran-Arab-Latin.epub` to the SD card (any folder, for example `/Books/`).
 
-## 4. Pilih font dan buka buku
+## 4. Select the font and open the book
 
-1. Buka **Settings > Reader > Font Family**, pilih **NotoQuran**.
-2. Buka bukunya. Pembukaan pertama bisa agak lama karena CrossPoint menyiapkan cache. Setelah itu cepat.
-3. Kalau buku sudah pernah dibuka sebelum font dipasang, tutup lalu buka ulang.
+1. Go to **Settings > Reader > Font Family** and choose **NotoQuran**.
+2. Open the book. The first time can be slow while CrossPoint builds its cache. After that it is fast.
+3. If you opened the book before installing the font, close it and open it again.
 
-## Masalah umum
+## Troubleshooting
 
-| Gejala | Penyebab | Solusi |
+| Symptom | Cause | Fix |
 |---|---|---|
-| Huruf Arab tampil sebagai kotak berisi "?" | Font yang dipilih tidak punya huruf Arab | Pasang NotoQuran dan pilih di Font Family |
-| Huruf Arab terpisah-pisah, tidak tersambung | Firmware di bawah 1.5.0 | Update CrossPoint |
-| NotoQuran tidak muncul di daftar font | Nama folder tidak sama dengan nama font, atau file salah tempat | Cek susunan folder di atas, lalu restart |
-| Harakat sedikit bergeser dari hurufnya | Keterbatasan tampilan Arab di CrossPoint | Belum ada solusi. Laporkan dengan foto lewat Issues |
-| Teks Arab terasa kecil | Ukuran font | Naikkan ukuran font di pengaturan Reader |
+| Arabic shows as boxes with "?" | The selected font has no Arabic letters | Install NotoQuran and select it under Font Family |
+| Arabic letters are disconnected | Firmware older than 1.5.0 | Update CrossPoint |
+| NotoQuran is not in the font list | Folder name does not match the font name, or files are in the wrong place | Check the folder layout above, then restart |
+| Vowel marks sit slightly off their letters | A limitation of Arabic rendering in CrossPoint | No fix yet. Report it with a photo in Issues |
+| Arabic text looks small | Font size | Increase the font size in the Reader settings |

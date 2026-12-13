@@ -2,83 +2,83 @@
 
 <img src="assets/cover.jpg" alt="Sampul Al-Qur'an Arab Latin" width="240" align="right">
 
-EPUB Al-Qur'an lengkap 30 juz dengan teks Arab dan transliterasi Latin di bawah setiap ayat. Dibuat untuk e-reader kecil seperti Xteink X3/X4 dengan firmware CrossPoint, dan juga bisa dikirim ke Kindle.
+A complete 30-juz Quran EPUB with the Arabic text and a Latin transliteration under every verse. Built for small e-readers such as the Xteink X3/X4 running CrossPoint, and can also be sent to Kindle.
 
-*English: a complete Quran EPUB (Arabic text plus as-recited Latin transliteration under every verse), built for small e-ink readers such as the Xteink X3/X4 running CrossPoint, and also usable on Kindle. Guides are in Indonesian.*
+The guides are in English. The text inside the book (headings, surah names, the "about this edition" page) is in Indonesian.
 
 ## Download
 
-- **Buku:** [`dist/Al-Quran-Arab-Latin.epub`](dist/Al-Quran-Arab-Latin.epub) (sekitar 0,8 MB), atau lewat halaman **Releases**.
-- **Font untuk Xteink/CrossPoint:** wajib dipasang agar huruf Arab tampil. File jadinya ada di [`dist/fonts/NotoQuran/`](dist/fonts/NotoQuran). Lihat [panduan CrossPoint](docs/CROSSPOINT.md).
+- **Book:** [`dist/Al-Quran-Arab-Latin.epub`](dist/Al-Quran-Arab-Latin.epub) (about 0.8 MB), or from the **Releases** page.
+- **Font for Xteink/CrossPoint:** required, or the Arabic letters will not show. Ready-made files are in [`dist/fonts/NotoQuran/`](dist/fonts/NotoQuran). See the [CrossPoint guide](docs/CROSSPOINT.md).
 
-## Cara memasang di Xteink X3/X4 (CrossPoint)
+## Install on Xteink X3/X4 (CrossPoint)
 
-Butuh **CrossPoint 1.5.0 atau lebih baru**. Kalau versimu lebih lama, update dulu lewat fitur update di perangkat atau lewat [crosspointreader.com](https://crosspointreader.com).
+You need **CrossPoint 1.5.0 or newer**. If yours is older, update from the device or at [crosspointreader.com](https://crosspointreader.com).
 
-**Langkah 1. Download dua file ini ke komputer atau HP**
+**Step 1. Download these two files to your computer or phone**
 
-- [Al-Quran-Arab-Latin.epub](https://github.com/GMahastra/quran-arab-latin-epub/releases/download/v1.0/Al-Quran-Arab-Latin.epub) (bukunya)
-- [NotoQuran-cpfont.zip](https://github.com/GMahastra/quran-arab-latin-epub/releases/download/v1.0/NotoQuran-cpfont.zip) (font huruf Arab)
+- [Al-Quran-Arab-Latin.epub](https://github.com/GMahastra/quran-arab-latin-epub/releases/download/v1.0/Al-Quran-Arab-Latin.epub) (the book)
+- [NotoQuran-cpfont.zip](https://github.com/GMahastra/quran-arab-latin-epub/releases/download/v1.0/NotoQuran-cpfont.zip) (the Arabic font)
 
-**Langkah 2. Ekstrak `NotoQuran-cpfont.zip`**
+**Step 2. Extract `NotoQuran-cpfont.zip`**
 
-Hasilnya folder `NotoQuran` berisi 4 file `.cpfont`.
+You get a `NotoQuran` folder with 4 `.cpfont` files.
 
-**Langkah 3. Pasang font dan buku**
+**Step 3. Install the font and the book**
 
-Pilih salah satu cara.
+Pick one method.
 
-*Lewat WiFi (tanpa melepas kartu SD):*
+*Over WiFi (no need to remove the SD card):*
 
-1. Nyalakan WiFi di Xteink.
-2. Di HP atau laptop yang tersambung ke jaringan WiFi yang sama, buka alamat yang tampil di layar Xteink.
-3. Buka tab **Fonts**, lalu upload keempat file `.cpfont`.
-4. Buka halaman file, lalu upload `Al-Quran-Arab-Latin.epub`.
+1. Turn on WiFi on the Xteink.
+2. On a phone or laptop on the same WiFi network, open the address shown on the Xteink's screen.
+3. Open the **Fonts** tab and upload all four `.cpfont` files.
+4. Open the files page and upload `Al-Quran-Arab-Latin.epub`.
 
-*Lewat kartu SD:*
+*With the SD card:*
 
-1. Matikan Xteink, lepas kartu SD, lalu colokkan ke komputer.
-2. Di kartu SD, buat folder bernama `.fonts` (diawali titik) kalau belum ada.
-3. Salin folder `NotoQuran` ke dalam `.fonts`. Hasilnya `/.fonts/NotoQuran/NotoQuran_12.cpfont` dan seterusnya.
-4. Salin `Al-Quran-Arab-Latin.epub` ke kartu SD, misalnya ke folder `Books`.
-5. Pasang kembali kartu SD, lalu nyalakan Xteink.
+1. Turn off the Xteink, remove the SD card and plug it into your computer.
+2. On the SD card, create a folder named `.fonts` (starting with a dot) if it does not exist.
+3. Copy the `NotoQuran` folder into `.fonts`. You get `/.fonts/NotoQuran/NotoQuran_12.cpfont` and so on.
+4. Copy `Al-Quran-Arab-Latin.epub` to the SD card, for example into a `Books` folder.
+5. Put the SD card back and turn on the Xteink.
 
-**Langkah 4. Pilih font**
+**Step 4. Select the font**
 
-Buka **Settings > Reader > Font Family**, lalu pilih **NotoQuran**.
+Go to **Settings > Reader > Font Family** and choose **NotoQuran**.
 
-**Langkah 5. Buka bukunya**
+**Step 5. Open the book**
 
-Pembukaan pertama bisa agak lama karena CrossPoint menyiapkan cache. Kalau huruf Arab masih tampil sebagai kotak atau terpisah-pisah, lihat [masalah umum](docs/CROSSPOINT.md#masalah-umum).
+The first time can be slow while CrossPoint builds its cache. If the Arabic still shows as boxes or disconnected letters, see [troubleshooting](docs/CROSSPOINT.md#troubleshooting).
 
-## Cara memasang di Kindle
+## Install on Kindle
 
-Kindle tidak bisa membuka EPUB yang disalin lewat kabel USB, jadi bukunya dikirim lewat **Send to Kindle**. Font tidak perlu dipasang.
+Kindle cannot open an EPUB copied over USB, so send the book with **Send to Kindle**. No font is needed.
 
 1. Download [Al-Quran-Arab-Latin.epub](https://github.com/GMahastra/quran-arab-latin-epub/releases/download/v1.0/Al-Quran-Arab-Latin.epub).
-2. Buka [amazon.com/sendtokindle](https://www.amazon.com/sendtokindle), lalu login dengan akun Amazon yang dipakai di Kindle.
-3. Tarik file EPUB ke kotak upload, atau klik untuk memilih file.
-4. Pilih Kindle tujuan, lalu kirim.
-5. Di Kindle, nyalakan WiFi lalu lakukan **Sync**.
-6. Buku muncul di Library. Buka seperti buku biasa.
+2. Open [amazon.com/sendtokindle](https://www.amazon.com/sendtokindle) and sign in with the Amazon account used on your Kindle.
+3. Drag the EPUB onto the upload box, or click to choose the file.
+4. Choose your Kindle and send.
+5. On the Kindle, turn on WiFi and **Sync**.
+6. The book appears in your Library. Open it like any other book.
 
-Cara lain (email, aplikasi Kindle di HP, atau Calibre) ada di [panduan Kindle](docs/KINDLE.md). Buku ini belum diuji langsung di Kindle.
+Other methods (email, the Kindle phone app, or Calibre) are in the [Kindle guide](docs/KINDLE.md). This book has not been tested on a Kindle yet.
 
-## Perangkat lain
+## Other devices
 
-Di Kobo, KOReader, Apple Books, Google Play Books, dan aplikasi EPUB lain, buka file EPUB langsung. Tidak perlu langkah khusus.
+On Kobo, KOReader, Apple Books, Google Play Books and other EPUB apps, just open the EPUB file.
 
-## Isi buku
+## What is in the book
 
-- 114 surah, 6.236 ayat, penomoran standar yang sama dengan Mushaf Standar Indonesia.
-- Setiap ayat: teks Arab, lalu nomor ayat dan transliterasi Latin.
-- Basmalah tampil sebagai baris tersendiri di atas setiap surah (kecuali At-Taubah). Di Al-Fatihah basmalah tetap ayat 1.
-- Penanda awal setiap juz dan 15 ayat sajdah.
-- Daftar isi berisi 114 surah dan awal 30 juz.
-- Halaman "Tentang edisi ini" di awal buku berisi sumber dan catatan.
-- File dipecah menjadi bagian kecil (maksimal sekitar 40 KB) supaya ringan di e-reader berprosesor kecil.
+- 114 surahs, 6,236 verses, with the same standard numbering as the Indonesian Standard Mushaf.
+- Each verse: the Arabic text, then the verse number and Latin transliteration.
+- The basmalah is on its own line above each surah (except At-Tawbah). In Al-Fatihah it remains verse 1.
+- Markers for the start of each juz and the 15 sajdah verses.
+- A table of contents with all 114 surahs and the start of all 30 juz.
+- An "about this edition" page (in Indonesian) with sources and notes.
+- Split into small files (about 40 KB at most) to stay light on low-powered e-readers.
 
-Contoh transliterasi (gaya sesuai bacaan):
+Transliteration sample (as-recited style):
 
 ```
 1:1    Bismillaahir Rahmaanir Raheem
@@ -86,39 +86,39 @@ Contoh transliterasi (gaya sesuai bacaan):
 112:1  Qul huwal laahu ahad
 ```
 
-## Catatan penting
+## Important notes
 
-- **Ejaan teks Arab.** Teks Arab memakai Tanzil "Simple" dengan ejaan imla'i (ejaan Arab standar), bukan Rasm Utsmani seperti Mushaf Standar Indonesia. Kata dan bacaannya sama, tetapi tulisan beberapa kata terlihat berbeda, misalnya يَا أَيُّهَا dan يَٰٓأَيُّهَا.
-- **Latin hanya alat bantu.** Ejaannya gaya bahasa Inggris (aa = a panjang, ee = i panjang, oo = u panjang). Huruf Latin tidak bisa mewakili semua bunyi huruf Arab dan hukum tajwid. Tetap belajar membaca teks Arab dengan guru.
-- **Belum ditashih.** File ini belum ditashih oleh Lajnah Pentashihan Mushaf Al-Qur'an (LPMQ). Jika ada ayat yang terasa janggal, cocokkan dengan mushaf cetak dan laporkan lewat Issues.
-- **Tampilan di perangkat.** Di Xteink, harakat bisa sedikit bergeser karena keterbatasan perangkat. Di Kindle belum diuji langsung.
+- **Arabic spelling.** The Arabic text is Tanzil "Simple" in imla'i (standard Arabic) spelling, not the Uthmani script used in the Indonesian Standard Mushaf. The words and recitation are the same, but some words look different, for example يَا أَيُّهَا and يَٰٓأَيُّهَا.
+- **The Latin is only an aid.** It uses English-style spelling (aa = long a, ee = long i, oo = long u). Latin letters cannot represent every Arabic sound or the rules of tajweed. Keep learning to read the Arabic with a teacher.
+- **Not officially verified.** This file has not been verified (tashih) by Indonesia's Quran review board, Lajnah Pentashihan Mushaf Al-Qur'an (LPMQ). If a verse looks wrong, compare it with a printed mushaf and report it in Issues.
+- **Display on devices.** On Xteink, vowel marks can sit slightly off because of device limitations. It has not been tested on Kindle.
 
-## Sumber dan pengecekan
+## Sources and checks
 
-| Bagian | Sumber |
+| Part | Source |
 |---|---|
-| Teks Arab | Tanzil Quran Text (Simple), [tanzil.net](https://tanzil.net), lewat [fawazahmed0/quran-api](https://github.com/fawazahmed0/quran-api) |
-| Transliterasi Latin | quran411.com, lewat fawazahmed0/quran-api (edisi `ara-quran-la1`) |
-| Juz dan ayat sajdah | `info.json` dari fawazahmed0/quran-api |
-| Nama surah (ejaan Kemenag) | paket npm [quran-kemenag](https://www.npmjs.com/package/quran-kemenag) 1.0.12 |
+| Arabic text | Tanzil Quran Text (Simple), [tanzil.net](https://tanzil.net), via [fawazahmed0/quran-api](https://github.com/fawazahmed0/quran-api) |
+| Latin transliteration | quran411.com, via fawazahmed0/quran-api (edition `ara-quran-la1`) |
+| Juz and sajdah verses | `info.json` from fawazahmed0/quran-api |
+| Surah names (Indonesian Kemenag spelling) | npm package [quran-kemenag](https://www.npmjs.com/package/quran-kemenag) 1.0.12 |
 
-Pengecekan yang sudah dilakukan:
+Checks done:
 
-- Data sumber dikunci dengan checksum ([`scripts/SHA256SUMS`](scripts/SHA256SUMS)).
-- [`scripts/check_epub.py`](scripts/check_epub.py) memastikan 6.236 ayat lengkap dan berurutan, dan setiap ayat Arab sama persis dengan sumber Tanzil.
-- Tiga salah ketik di data Latin sumber dirapikan (12:34, 12:97, 25:34). Ayat lain tidak diubah.
-- Saat penyusunan, teks Arab juga dicocokkan kata per kata dengan salinan Tanzil kedua (Rasm Utsmani). Semua ayat berisi kata yang sama. Perbedaannya hanya gaya ejaan.
-- Lolos [EPUBCheck](https://github.com/w3c/epubcheck) tanpa error atau peringatan.
+- Source data is pinned by checksum ([`scripts/SHA256SUMS`](scripts/SHA256SUMS)).
+- [`scripts/check_epub.py`](scripts/check_epub.py) confirms all 6,236 verses are present and in order, and every Arabic verse is identical to the Tanzil source.
+- Three typos in the source Latin data were fixed (12:34, 12:97, 25:34). No other verse was changed.
+- While preparing the book, the Arabic text was also compared word by word with a second Tanzil copy (Uthmani script). Every verse has the same words. The only differences are spelling style.
+- Passes [EPUBCheck](https://github.com/w3c/epubcheck) with no errors or warnings.
 
-## Build ulang
+## Rebuilding
 
-Butuh `curl`, `npm`, Python 3 dengan Pillow yang mendukung libraqm (untuk sampul), dan opsional `epubcheck`.
+Requires `curl`, `npm`, Python 3 with Pillow built with libraqm (for the cover), and optionally `epubcheck`.
 
 ```bash
-scripts/build.sh          # unduh data, buat sampul, build EPUB, cek isi
-scripts/build_fonts.sh    # opsional: buat font NotoQuran (.cpfont) untuk CrossPoint
+scripts/build.sh          # download data, make the cover, build the EPUB, check it
+scripts/build_fonts.sh    # optional: build the NotoQuran (.cpfont) font for CrossPoint
 ```
 
-## Lisensi
+## License
 
-Kode di folder `scripts/` berlisensi MIT ([LICENSE](LICENSE)). Teks Al-Qur'an, transliterasi, data, dan font punya lisensi masing-masing. Lihat [NOTICE.md](NOTICE.md).
+The code in `scripts/` is MIT licensed ([LICENSE](LICENSE)). The Quran text, transliteration, data and fonts have their own licenses. See [NOTICE.md](NOTICE.md).
